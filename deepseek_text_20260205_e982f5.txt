@@ -1,0 +1,16 @@
+horbtec-uganda-admin/
+│
+├── index.html              # Main application interface
+├── styles/                 # CSS styles
+│   └── main.css
+├── scripts/                # JavaScript files
+│   ├── app.js             # Main application logic
+│   ├── admin-hierarchy.js # Static Uganda admin data
+│   └── overpass-helper.js # Overpass API utilities
+├── lib/                    # External libraries
+│   └── leaflet/
+│       ├── leaflet.js
+│       └── leaflet.css
+├── data/                   # Data files
+│   └── uganda-boundaries.geojson
+└── README.md               # Project documentation
